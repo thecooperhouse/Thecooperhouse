@@ -1,5 +1,19 @@
 # Reproducible championship estimates
 
+## 30 November 2026 calculation
+
+Version `weekend-bootstrap-1.0.8` adds the completed Qatar Formula 1 and Valencia MotoGP weekends. The empirical method is unchanged; the assumption wording now refers to remaining-event entry overrides. Official final classifications, penalties and complete standings reconcile before the trials run.
+
+Formula 1 has one Grand Prix and no Sprints remaining. The 2026 MotoGP championship season is complete, so it has zero remaining points and no future weekend is sampled. The program nevertheless executed 200,000 trials for each championship, using seeds F1 `20261130` and MotoGP `20261201`; each already-clinched entrant won all 200,000 model paths. Formula 1 constructors used the same 200,000 driver-outcome paths. Maximum possible points and mathematical status are calculated separately from simulated chances.
+
+Run:
+
+```bash
+python championship_model.py --inputs inputs-2026-11-30.json --output reproduced.json --simulations 200000 --seed 20261130 --moto-seed 20261201 --half-life 5 --concentration 15 --batch-size 10000
+```
+
+The saved output records the model/code/input hashes, environment versions, UTC timestamp, runtime, five rolling held-out GP diagnostics and every invariant. The remaining Formula 1 round uses the confirmed Haas entry override; MotoGP entry assumptions no longer affect a completed season. No completed-championship calibration is available, and the diagnostics do not establish predictive calibration.
+
 ## 23 November 2026 calculation
 
 Version `weekend-bootstrap-1.0.7` adds the completed Las Vegas Formula 1 and Portugal MotoGP weekends and maps the newly observed Ducati Lenovo and Pramac Yamaha substitute rides to their regular seats for future empirical resampling. Official standings, penalties and complete classifications reconcile before any trial runs. Formula 1 has two Grands Prix and no Sprints remaining; MotoGP has one Grand Prix and one Sprint remaining.

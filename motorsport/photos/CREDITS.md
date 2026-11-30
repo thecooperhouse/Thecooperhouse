@@ -105,6 +105,32 @@ Keep the v16 photographs and all earlier images: archived HTML pages still refer
 
 Keep every older image and its credit: archived HTML pages still reference them. Historical photographs are labelled with their event and year and do not depict the latest race result. No creator, subject, team or organiser endorsement is implied.
 
+## Added in v25 — 30 November 2026
+
+### Formula 1: Singapore Grand Prix practice, 2024
+
+- File: `bottas-singapore-2024-20261130.jpg` (960 × 640, 143,110 bytes).
+- Creator: **Henrikkoh333**.
+- Source: [Valtteri Bottas on track, Singapore Grand Prix 2024.jpg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Valtteri_Bottas_on_track,_Singapore_Grand_Prix_2024.jpg).
+- Exact licence: **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+- Licence: https://creativecommons.org/licenses/by/4.0/
+- The individual Commons file page identifies the creator, 2024 Singapore Grand Prix practice context and licence. Checked 30 November 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `1ae96c0d9afb4bbaee22ab2acf0b78a64278b82249eb990712fed1bd4bf21216`.
+
+### MotoGP: Japanese Grand Prix, Motegi, 2018
+
+- File: `marquez-motegi-2018-20261130.jpg` (960 × 640, 150,293 bytes).
+- Creator: **Box Repsol**.
+- Source: [Marc Márquez 2018 Motegi.jpg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez_2018_Motegi.jpg).
+- Exact licence: **Creative Commons Attribution 2.0 Generic (CC BY 2.0)**.
+- Licence: https://creativecommons.org/licenses/by/2.0/
+- The individual Commons file page identifies the creator and event, and records FlickreviewR 2's confirmation of the Flickr licence on 30 January 2019. Checked 30 November 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `e0de35c5073bac4692c62567c517de9c8685b3c5a6d3a664fb0070f345a5b2ca`.
+
+Every prior image and credit remains in place because archived dashboard pages still reference those files. No creator, subject, team or organiser endorsement is implied.
+
 ## Added in v24 — 23 November 2026
 
 ### Formula 1: Singapore Grand Prix practice, 2024
