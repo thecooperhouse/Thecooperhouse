@@ -1,0 +1,82 @@
+{
+  "checked_at_utc": "2026-11-30T02:22:25.612Z",
+  "browser": "Chromium 156.0.8078.4",
+  "viewports": [
+    "1280×1000",
+    "390×844",
+    "320×844"
+  ],
+  "checks": [
+    "JavaScript execution",
+    "one checkbox per series",
+    "latest race/Sprint, standings, news and analysis hidden/inert by default",
+    "reveal/hide with keyboard and pointer",
+    "independent series choices",
+    "reload persistence",
+    "new-event protection",
+    "malformed, blocked and legacy storage",
+    "keyboard tabs and Home/End",
+    "earlier results accessible",
+    "images decode",
+    "no page overflow",
+    "hidden accessibility and focus exclusion",
+    "all official standings and analysis rows match reference including tied order",
+    "stable nonmutating descending points sort",
+    "clinch independent of source row order",
+    "Tab and Shift+Tab reach both watched controls",
+    "visible keyboard focus",
+    "Space reveals and hides both series",
+    "Qatar 2026 MotoGP restarted Sprint regression remains correct",
+    "Qatar F1 final race order, points, statuses and fastest lap match official reference",
+    "Valencia complete Sprint and GP order, points, timings and DNF match official reference",
+    "Sprint, GP race-lap and qualifying records remain distinct",
+    "standings totals, input/page/forecast consistency and Brisbane date rollovers",
+    "completed-season empty calendar and no-next-session state",
+    "new photo hashes, licence labels and image decoding",
+    "exact prior-page archive hash"
+  ],
+  "images": [
+    {
+      "src": "photos/bottas-singapore-2024-20261130.jpg",
+      "loaded": true,
+      "width": 960,
+      "height": 640
+    },
+    {
+      "src": "photos/marquez-motegi-2018-20261130.jpg",
+      "loaded": true,
+      "width": 960,
+      "height": 640
+    }
+  ],
+  "errors": [],
+  "status": "passed",
+  "candidate_head_sha": "40f8ff24cc2f7e50266dbc31f7d582aa5cf5d444",
+  "pull_request_test_sha": "693392a3ec31af4817d132c6cdd74813ce9b6cf4",
+  "page_sha256": "9daea207e53f01f0075806f2fe987318cc9b7cde1adb32e074efe93a857c2434",
+  "playwright_version": "1.64.1",
+  "review": {
+    "scope": "Complete 30 November 2026 Formula 1 and MotoGP update, including newly completed weekends, current standings, final or remaining calendars, Brisbane viewing times, photos, archive and model output.",
+    "screenshots_reviewed": [
+      "desktop-hidden.png",
+      "mobile-320-hidden.png",
+      "qatar-race-desktop.png",
+      "valencia-sprint-mobile-320.png",
+      "valencia-race-desktop.png",
+      "moto-standings.png",
+      "moto-analysis.png"
+    ],
+    "visual_review": "Spoiler-safe initial desktop and 320 px mobile views, the full newest classifications, final MotoGP standings and completed-season analysis were readable without table clipping or horizontal page overflow.",
+    "reproducibility": "A second 200,000-trial run per championship reproduced every substantive output, eligibility result, invariant and backtest exactly; only the calculation timestamp and elapsed seconds differed.",
+    "photos": "Both new 960 × 640 local images decoded in Chromium. Individual Commons pages were checked for creator and licence; visible credits, exact licence/version links, modification disclosures, dimensions and hashes are recorded.",
+    "limitations": [
+      "No physical screen-reader audit; keyboard operation, focus visibility, hidden/inert behaviour and accessibility-tree exclusion were tested in Chromium.",
+      "The empirical model has limited historical validation and no completed-championship calibration; saved rolling diagnostics do not establish predictive calibration.",
+      "This run did not freshly re-audit every older result, archived claim or historical steward decision unrelated to the new weekends."
+    ],
+    "workflow_url": "https://github.com/thecooperhouse/Thecooperhouse/actions/runs/46340405817",
+    "artifact_id": 15341323246,
+    "artifact_digest": "sha256:c0d7a0fffeabad3b6053207c51a034afc50077ff78c3bf6e00a2fe1c719177d7",
+    "artifact_retention_until": "2026-12-30"
+  }
+}
