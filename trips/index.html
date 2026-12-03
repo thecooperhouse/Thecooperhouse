@@ -377,14 +377,12 @@
         <div class="ride ride--planned">
             <p class="status">Planned</p>
             <h2>Tenterfield Ride &amp; Drive — 5–6 December 2026</h2>
-            <p class="blurb">Option A: Saturday via Lions Road and Kyogle; Sunday home via Liston and Queen Mary Falls. Option B: reverse the loop, taking the Falls on Saturday and Lions Road on Sunday to avoid potential afternoon storms. Both are approximately 626 km on sealed roads; direction to be chosen after the final weather check.</p>
+            <p class="blurb">Revised plan (4 December): Saturday via Rathdowney, Woodenbong for early lunch, Legume and Liston to Tenterfield, avoiding flood-affected roads around The Head and skipping Killarney. Sunday returns via Drake, Tabulam, Mallanganee, Casino, Kyogle and Lions Road. Departure 8 am QLD Saturday; 8 am NSW Sunday. Check current road closures, sealed access and weather before departure. Approximately 620 km over two days.</p>
             <div class="links">
-                <a class="btn btn--primary" href="pdf/tenterfield-ride-card-options-a-and-b-2026.pdf">Ride card – Options A &amp; B</a>
-                <a class="btn" href="pdf/tenterfield-ride-card-2026.pdf">Original Option A ride card</a>
-                <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Wellington+Point+QLD&amp;destination=Tenterfield+NSW&amp;waypoints=Beaudesert+QLD%7CDugandan+Hotel+QLD%7CTeviot+Falls+Lookout+QLD%7CQueen+Mary+Falls+Picnic+Area+QLD%7CKillarney+QLD%7CLegume+NSW%7CListon+NSW&amp;travelmode=driving">🗺️ B · Saturday Google Maps</a>
-                <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tenterfield+NSW&amp;destination=Wellington+Point+QLD&amp;waypoints=Lunatic+Hotel+Drake+NSW%7CTabulam+NSW%7CBruxner+Highway+and+Bulmers+Road%2C+Mallanganee+NSW%7CCasino+NSW%7CExchange+Hotel+Kyogle+NSW%7CBorder+Loop+lookout+and+picnic+area+NSW%7CAndrew+Drynan+Park%2C+Running+Creek+QLD%7CRathdowney+Store+QLD%7CBeaudesert+QLD&amp;travelmode=driving">🗺️ B · Sunday Google Maps</a>
-                <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Wellington+Point+QLD&amp;destination=Tenterfield+NSW&amp;waypoints=Beaudesert+QLD%7CRathdowney+Store+QLD%7CAndrew+Drynan+Park%2C+Running+Creek+QLD%7CBorder+Loop+lookout+and+picnic+area+NSW%7CExchange+Hotel+Kyogle+NSW%7CCasino+NSW%7CBruxner+Highway+and+Bulmers+Road%2C+Mallanganee+NSW%7CTabulam+NSW%7CLunatic+Hotel+Drake+NSW&amp;travelmode=driving">🗺️ A · Saturday Google Maps</a>
-                <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tenterfield+NSW&amp;destination=Wellington+Point+QLD&amp;waypoints=Liston+NSW%7CLegume+NSW%7CKillarney+QLD%7CQueen+Mary+Falls+Picnic+Area+QLD%7CTeviot+Falls+Lookout+QLD%7CDugandan+Hotel+QLD%7CBeaudesert+QLD&amp;travelmode=driving">🗺️ A · Sunday Google Maps</a>
+                <a class="btn btn--primary" href="pdf/tenterfield-ride-card-option-c-2026.pdf">Option C – updated ride card</a>
+                <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Wellington%20Point%20QLD&amp;destination=Tenterfield%20NSW&amp;waypoints=Beaudesert%20QLD%7CRathdowney%20Store%20QLD%7CWoodenbong%20NSW%7CLegume%20NSW%7CListon%20NSW&amp;travelmode=driving">Saturday Google Maps</a>
+                <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tenterfield+NSW&amp;destination=Wellington+Point+QLD&amp;waypoints=Lunatic+Hotel+Drake+NSW%7CTabulam+NSW%7CBruxner+Highway+and+Bulmers+Road%2C+Mallanganee+NSW%7CCasino+NSW%7CExchange+Hotel+Kyogle+NSW%7CBorder+Loop+lookout+and+picnic+area+NSW%7CAndrew+Drynan+Park%2C+Running+Creek+QLD%7CRathdowney+Store+QLD%7CBeaudesert+QLD&amp;travelmode=driving">Sunday Google Maps</a>
+                <a class="btn" href="pdf/tenterfield-ride-card-options-a-and-b-2026.pdf">Previous options A &amp; B (archive)</a>
             </div>
         </div>
         <div class="ride ride--ridden">
@@ -442,18 +440,18 @@ const RIDES = [
   {
     "status": "planned",
     "title": "Tenterfield Ride & Drive",
-    "route": "Wellington Point ↔ Tenterfield · Lions Road and Queen Mary Falls · Options A & B",
+    "route": "Wellington Point → Woodenbong → Liston → Tenterfield · home via Lions Road",
     "start": "2026-12-05",
     "end": "2026-12-06",
-    "blurb": "Simon on the Yamaha FJR1300 and Shaun in the Porsche GT3. Option A: Saturday via Lions Road and Kyogle; Sunday home via Liston and Queen Mary Falls. Option B: reverse the loop, taking the Falls on Saturday and Lions Road on Sunday to avoid potential afternoon storms. Both are approximately 626 km on sealed roads; direction to be chosen after the final weather check.",
+    "blurb": "Simon on the Yamaha FJR1300 and Shaun in the Porsche GT3. Revised plan (4 December): Saturday via Rathdowney, Woodenbong for early lunch, Legume and Liston to Tenterfield, avoiding flood-affected roads around The Head and skipping Killarney. Sunday returns via Drake, Tabulam, Mallanganee, Casino, Kyogle and Lions Road. Departure 8 am QLD Saturday; 8 am NSW Sunday. Check current road closures, sealed access and weather before departure.",
     "stats": [
       [
         "Distance",
-        "≈626 km"
+        "≈620 km"
       ],
       [
         "Surface",
-        "Sealed roads"
+        "Sealed roads intended"
       ],
       [
         "Stay",
@@ -462,34 +460,36 @@ const RIDES = [
     ],
     "days": [
       {
-        "label": "A Sat / B Sun · Lions Road and the Bruxner",
-        "km": 334
+        "label": "Sat · Woodenbong and Liston",
+        "km": 286
       },
       {
-        "label": "A Sun / B Sat · Liston and the Falls",
-        "km": 292
+        "label": "Sun · Bruxner and Lions Road",
+        "km": 334
       }
     ],
     "links": [
       {
-        "label": "Ride card – Options A & B",
-        "href": "pdf/tenterfield-ride-card-options-a-and-b-2026.pdf",
+        "label": "Option C – updated ride card",
+        "href": "pdf/tenterfield-ride-card-option-c-2026.pdf",
         "primary": true,
         "ext": "PDF"
       },
       {
-        "label": "🗺️ A · Saturday Google Maps",
-        "href": "https://www.google.com/maps/dir/?api=1&origin=Wellington+Point+QLD&destination=Tenterfield+NSW&waypoints=Beaudesert+QLD%7CRathdowney+Store+QLD%7CAndrew+Drynan+Park%2C+Running+Creek+QLD%7CBorder+Loop+lookout+and+picnic+area+NSW%7CExchange+Hotel+Kyogle+NSW%7CCasino+NSW%7CBruxner+Highway+and+Bulmers+Road%2C+Mallanganee+NSW%7CTabulam+NSW%7CLunatic+Hotel+Drake+NSW&travelmode=driving",
+        "label": "Saturday Google Maps",
+        "href": "https://www.google.com/maps/dir/?api=1&origin=Wellington%20Point%20QLD&destination=Tenterfield%20NSW&waypoints=Beaudesert%20QLD%7CRathdowney%20Store%20QLD%7CWoodenbong%20NSW%7CLegume%20NSW%7CListon%20NSW&travelmode=driving",
         "ext": "MAP"
       },
       {
-        "label": "🗺️ A · Sunday Google Maps",
-        "href": "https://www.google.com/maps/dir/?api=1&origin=Tenterfield+NSW&destination=Wellington+Point+QLD&waypoints=Liston+NSW%7CLegume+NSW%7CKillarney+QLD%7CQueen+Mary+Falls+Picnic+Area+QLD%7CTeviot+Falls+Lookout+QLD%7CDugandan+Hotel+QLD%7CBeaudesert+QLD&travelmode=driving",
+        "label": "Sunday Google Maps",
+        "href": "https://www.google.com/maps/dir/?api=1&origin=Tenterfield+NSW&destination=Wellington+Point+QLD&waypoints=Lunatic+Hotel+Drake+NSW%7CTabulam+NSW%7CBruxner+Highway+and+Bulmers+Road%2C+Mallanganee+NSW%7CCasino+NSW%7CExchange+Hotel+Kyogle+NSW%7CBorder+Loop+lookout+and+picnic+area+NSW%7CAndrew+Drynan+Park%2C+Running+Creek+QLD%7CRathdowney+Store+QLD%7CBeaudesert+QLD&travelmode=driving",
         "ext": "MAP"
       },
-      {"label": "🗺️ B · Saturday Google Maps", "href": "https://www.google.com/maps/dir/?api=1&origin=Wellington+Point+QLD&destination=Tenterfield+NSW&waypoints=Beaudesert+QLD%7CDugandan+Hotel+QLD%7CTeviot+Falls+Lookout+QLD%7CQueen+Mary+Falls+Picnic+Area+QLD%7CKillarney+QLD%7CLegume+NSW%7CListon+NSW&travelmode=driving", "ext": "MAP"},
-      {"label": "🗺️ B · Sunday Google Maps", "href": "https://www.google.com/maps/dir/?api=1&origin=Tenterfield+NSW&destination=Wellington+Point+QLD&waypoints=Lunatic+Hotel+Drake+NSW%7CTabulam+NSW%7CBruxner+Highway+and+Bulmers+Road%2C+Mallanganee+NSW%7CCasino+NSW%7CExchange+Hotel+Kyogle+NSW%7CBorder+Loop+lookout+and+picnic+area+NSW%7CAndrew+Drynan+Park%2C+Running+Creek+QLD%7CRathdowney+Store+QLD%7CBeaudesert+QLD&travelmode=driving", "ext": "MAP"},
-      {"label": "Original Option A ride card", "href": "pdf/tenterfield-ride-card-2026.pdf", "ext": "PDF"}
+      {
+        "label": "Previous options A & B (archive)",
+        "href": "pdf/tenterfield-ride-card-options-a-and-b-2026.pdf",
+        "ext": "PDF"
+      }
     ]
   },
   {
