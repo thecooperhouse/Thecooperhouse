@@ -353,6 +353,23 @@
         @media (prefers-reduced-motion: reduce) {
             .btn, .chip { transition: none; }
         }
+
+        .ride-recap { margin-top: 1.55rem; padding-top: 1.15rem; border-top: 1px solid var(--line); }
+        .ride-recap h3, .ride-recap h4 { margin: 0 0 .65rem; }
+        .ride-recap h4 { margin-top: 1.35rem; }
+        .ride-recap p { color: var(--ink-soft); line-height: 1.55; }
+        .ride-recap table { width: 100%; border-collapse: collapse; font-size: .91rem; line-height: 1.4; }
+        .ride-recap th, .ride-recap td { padding: .55rem .45rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+        .ride-recap thead th { color: var(--ink-soft); }
+        .ride-recap-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin: 1.2rem 0 .85rem; }
+        .ride-recap-gallery figure { margin: 0; }
+        .ride-recap-gallery img { display: block; width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: .5rem; }
+        .ride-recap-gallery figcaption { margin-top: .35rem; color: var(--ink-soft); font-size: .85rem; }
+        @media (max-width: 540px) {
+            .ride-recap table { font-size: .83rem; }
+            .ride-recap th, .ride-recap td { padding: .5rem .25rem; }
+            .ride-recap-gallery { grid-template-columns: 1fr; }
+        }
     </style>
 </head>
 <body>
@@ -373,17 +390,76 @@
 
     <main id="rides"></main>
 
+    <template id="tenterfield-recap-template">
+<section class="ride-recap" id="tenterfield-recap" aria-labelledby="tenterfield-recap-heading">
+<h3 id="tenterfield-recap-heading">Option C vs what we actually did</h3>
+<p>Simon on the Yamaha FJR1300, Shaun in the Porsche 911 GT3. We made it to Tenterfield about an hour ahead of plan on Saturday, with the FJR under cover before the heavy rain. Sunday brought blue skies at Mallanganee and Border Loop, and Simon was home before 1 pm Queensland time.</p>
+<h4>Saturday | Woodenbong and Liston</h4>
+<table><thead><tr><th scope="col">Stop</th><th scope="col">Option C</th><th scope="col">Actual</th></tr></thead><tbody>
+<tr><th scope="row">Cornubia 7-Eleven</th><td>8 am QLD revised meetup</td><td>8:02 am QLD arrival. The original card started at Wellington Point; actual departure wasn’t recorded.</td></tr>
+<tr><th scope="row">Rathdowney</th><td>9:45 am QLD</td><td>9:18 am QLD · 27 min early</td></tr>
+<tr><th scope="row">Woodenbong</th><td>11:45 am NSW</td><td>11:12 am NSW · 33 min early</td></tr>
+<tr><th scope="row">Liston</th><td>1:50 pm NSW</td><td>By 12:56 pm NSW · at least 54 min early</td></tr>
+<tr><th scope="row">Tenterfield</th><td>2:30–2:50 pm NSW</td><td>1:36 pm NSW · 54–74 min early</td></tr>
+</tbody></table>
+<p>Heavy rain was reported at 2:36 pm NSW, right in the original arrival window.</p>
+<h4>Sunday | Mallanganee and Border Loop</h4>
+<table><thead><tr><th scope="col">Stop</th><th scope="col">Option C</th><th scope="col">Actual</th></tr></thead><tbody>
+<tr><th scope="row">The Little Nook, Tenterfield</th><td>8 am NSW departure</td><td>Coffee by 6:51 am NSW. Actual departure wasn’t recorded.</td></tr>
+<tr><th scope="row">Mallanganee Lookout and Observatory</th><td>9:40 am NSW at the turn-off</td><td>By 9:18 am NSW</td></tr>
+<tr><th scope="row">Peter’s Food Hall, Kyogle</th><td>11:10 am NSW lunch stop</td><td>Breakfast by 10:20 am NSW</td></tr>
+<tr><th scope="row">Border Loop Lookout</th><td>12:45 pm NSW</td><td>By 11:44 am NSW · at least 1 hr early</td></tr>
+<tr><th scope="row">Beaudesert</th><td>Pass through</td><td>Servo stop by 11:52 am QLD</td></tr>
+<tr><th scope="row">Home (QLD)</th><td>2:30–3:00 pm QLD</td><td>12:58 pm QLD · about 1½–2 hours early</td></tr>
+</tbody></table>
+<p>The Garmin trace shows the return through the Lions Road corridor after Border Loop.</p>
+<div class="ride-recap-gallery">
+<figure><a href="images/tenterfield-2026-mallanganee.webp"><img src="images/tenterfield-2026-mallanganee.webp" alt="The metal rings of Mallanganee Observatory under a clear blue sky" loading="lazy"></a><figcaption>Mallanganee Observatory</figcaption></figure>
+<figure><a href="images/tenterfield-2026-border-loop.webp"><img src="images/tenterfield-2026-border-loop.webp" alt="Forested ranges from the signed Border Loop Lookout" loading="lazy"></a><figcaption>Border Loop Lookout</figcaption></figure>
+</div>
+<p>Times are local. “By” means a check-in, photo or receipt confirms we were there by that time. The original Option C ride card above remains the plan; this recap records confirmed stops rather than a full GPS track.</p>
+</section>
+    </template>
+
     <noscript>
-        <div class="ride ride--planned">
-            <p class="status">Planned</p>
+        <div class="ride ride--ridden">
+            <p class="status">Ridden</p>
             <h2>Tenterfield Ride &amp; Drive — 5–6 December 2026</h2>
-            <p class="blurb">Revised plan (4 December): Saturday via Rathdowney, Woodenbong for early lunch, Legume and Liston to Tenterfield, avoiding flood-affected roads around The Head and skipping Killarney. Sunday returns via Drake, Tabulam, Mallanganee, Casino, Kyogle and Lions Road. Departure 8 am QLD Saturday; 8 am NSW Sunday. Check current road closures, sealed access and weather before departure. Approximately 620 km over two days.</p>
+            <p class="blurb">Tenterfield before the heavy rain on Saturday; back via Lions Road on Sunday. The original Option C plan and maps are kept below for comparison.</p>
             <div class="links">
                 <a class="btn btn--primary" href="pdf/tenterfield-ride-card-option-c-2026.pdf">Option C – updated ride card</a>
                 <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Wellington%20Point%20QLD&amp;destination=Tenterfield%20NSW&amp;waypoints=Beaudesert%20QLD%7CRathdowney%20Store%20QLD%7CWoodenbong%20NSW%7CLegume%20NSW%7CListon%20NSW&amp;travelmode=driving">Saturday Google Maps</a>
                 <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Tenterfield+NSW&amp;destination=Wellington+Point+QLD&amp;waypoints=Lunatic+Hotel+Drake+NSW%7CTabulam+NSW%7CBruxner+Highway+and+Bulmers+Road%2C+Mallanganee+NSW%7CCasino+NSW%7CExchange+Hotel+Kyogle+NSW%7CBorder+Loop+lookout+and+picnic+area+NSW%7CAndrew+Drynan+Park%2C+Running+Creek+QLD%7CRathdowney+Store+QLD%7CBeaudesert+QLD&amp;travelmode=driving">Sunday Google Maps</a>
                 <a class="btn" href="pdf/tenterfield-ride-card-options-a-and-b-2026.pdf">Previous options A &amp; B (archive)</a>
             </div>
+<section class="ride-recap" id="tenterfield-recap" aria-labelledby="tenterfield-recap-heading">
+<h3 id="tenterfield-recap-heading">Option C vs what we actually did</h3>
+<p>Simon on the Yamaha FJR1300, Shaun in the Porsche 911 GT3. We made it to Tenterfield about an hour ahead of plan on Saturday, with the FJR under cover before the heavy rain. Sunday brought blue skies at Mallanganee and Border Loop, and Simon was home before 1 pm Queensland time.</p>
+<h4>Saturday | Woodenbong and Liston</h4>
+<table><thead><tr><th scope="col">Stop</th><th scope="col">Option C</th><th scope="col">Actual</th></tr></thead><tbody>
+<tr><th scope="row">Cornubia 7-Eleven</th><td>8 am QLD revised meetup</td><td>8:02 am QLD arrival. The original card started at Wellington Point; actual departure wasn’t recorded.</td></tr>
+<tr><th scope="row">Rathdowney</th><td>9:45 am QLD</td><td>9:18 am QLD · 27 min early</td></tr>
+<tr><th scope="row">Woodenbong</th><td>11:45 am NSW</td><td>11:12 am NSW · 33 min early</td></tr>
+<tr><th scope="row">Liston</th><td>1:50 pm NSW</td><td>By 12:56 pm NSW · at least 54 min early</td></tr>
+<tr><th scope="row">Tenterfield</th><td>2:30–2:50 pm NSW</td><td>1:36 pm NSW · 54–74 min early</td></tr>
+</tbody></table>
+<p>Heavy rain was reported at 2:36 pm NSW, right in the original arrival window.</p>
+<h4>Sunday | Mallanganee and Border Loop</h4>
+<table><thead><tr><th scope="col">Stop</th><th scope="col">Option C</th><th scope="col">Actual</th></tr></thead><tbody>
+<tr><th scope="row">The Little Nook, Tenterfield</th><td>8 am NSW departure</td><td>Coffee by 6:51 am NSW. Actual departure wasn’t recorded.</td></tr>
+<tr><th scope="row">Mallanganee Lookout and Observatory</th><td>9:40 am NSW at the turn-off</td><td>By 9:18 am NSW</td></tr>
+<tr><th scope="row">Peter’s Food Hall, Kyogle</th><td>11:10 am NSW lunch stop</td><td>Breakfast by 10:20 am NSW</td></tr>
+<tr><th scope="row">Border Loop Lookout</th><td>12:45 pm NSW</td><td>By 11:44 am NSW · at least 1 hr early</td></tr>
+<tr><th scope="row">Beaudesert</th><td>Pass through</td><td>Servo stop by 11:52 am QLD</td></tr>
+<tr><th scope="row">Home (QLD)</th><td>2:30–3:00 pm QLD</td><td>12:58 pm QLD · about 1½–2 hours early</td></tr>
+</tbody></table>
+<p>The Garmin trace shows the return through the Lions Road corridor after Border Loop.</p>
+<div class="ride-recap-gallery">
+<figure><a href="images/tenterfield-2026-mallanganee.webp"><img src="images/tenterfield-2026-mallanganee.webp" alt="The metal rings of Mallanganee Observatory under a clear blue sky" loading="lazy"></a><figcaption>Mallanganee Observatory</figcaption></figure>
+<figure><a href="images/tenterfield-2026-border-loop.webp"><img src="images/tenterfield-2026-border-loop.webp" alt="Forested ranges from the signed Border Loop Lookout" loading="lazy"></a><figcaption>Border Loop Lookout</figcaption></figure>
+</div>
+<p>Times are local. “By” means a check-in, photo or receipt confirms we were there by that time. The original Option C ride card above remains the plan; this recap records confirmed stops rather than a full GPS track.</p>
+</section>
         </div>
         <div class="ride ride--ridden">
             <p class="status">Ridden</p>
@@ -438,15 +514,15 @@
 
 const RIDES = [
   {
-    "status": "planned",
+    "status": "ridden",
     "title": "Tenterfield Ride & Drive",
     "route": "Wellington Point → Woodenbong → Liston → Tenterfield · home via Lions Road",
     "start": "2026-12-05",
     "end": "2026-12-06",
-    "blurb": "Simon on the Yamaha FJR1300 and Shaun in the Porsche GT3. Revised plan (4 December): Saturday via Rathdowney, Woodenbong for early lunch, Legume and Liston to Tenterfield, avoiding flood-affected roads around The Head and skipping Killarney. Sunday returns via Drake, Tabulam, Mallanganee, Casino, Kyogle and Lions Road. Departure 8 am QLD Saturday; 8 am NSW Sunday. Check current road closures, sealed access and weather before departure.",
+    "blurb": "Tenterfield before the heavy rain on Saturday; back via Lions Road on Sunday. The original Option C plan and maps are kept below for comparison.",
     "stats": [
       [
-        "Distance",
+        "Planned distance",
         "≈620 km"
       ],
       [
@@ -460,11 +536,11 @@ const RIDES = [
     ],
     "days": [
       {
-        "label": "Sat · Woodenbong and Liston",
+        "label": "Sat · Woodenbong and Liston (plan)",
         "km": 286
       },
       {
-        "label": "Sun · Bruxner and Lions Road",
+        "label": "Sun · Bruxner and Lions Road (plan)",
         "km": 334
       }
     ],
@@ -490,7 +566,8 @@ const RIDES = [
         "href": "pdf/tenterfield-ride-card-options-a-and-b-2026.pdf",
         "ext": "PDF"
       }
-    ]
+    ],
+    "recap": true
   },
   {
     status: "ridden",
@@ -608,6 +685,7 @@ function rideHTML(r) {
     '<div class="stats">' + stats + '</div>' +
     split +
     '<div class="links">' + links + '</div>' +
+    (r.recap ? document.getElementById("tenterfield-recap-template").innerHTML : "") +
   '</article>';
 }
 
@@ -627,7 +705,7 @@ function render(filter) {
 }
 
 /* next upcoming ride */
-const upcoming = sorted.filter(r => daysUntil(r.end) >= 0)
+const upcoming = sorted.filter(r => !['ridden', 'driven'].includes(r.status) && daysUntil(r.end) >= 0)
                        .sort((a, b) => a.start.localeCompare(b.start))[0];
 if (upcoming) {
   const n = daysUntil(upcoming.start);
