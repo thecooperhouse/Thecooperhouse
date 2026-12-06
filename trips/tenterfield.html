@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tenterfield Ride &amp; Drive — The Cooperhouse</title>
+    <meta name="description" content="Five photos and a planned-versus-actual recap of the Tenterfield ride and drive via Woodenbong and Lions Road.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Archivo+Expanded:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --ink:#1b1f24; --ink-soft:#4b5563; --ink-faint:#697480; --bg:#eef0f2; --card-bg:#fff; --line:#d8dce1; --accent:#a8501c; --deep:#2f4858; }
+        * { box-sizing:border-box; }
+        body { font-family:'Archivo',Arial,sans-serif; color:var(--ink); background:var(--bg); margin:0; padding:40px 20px; -webkit-font-smoothing:antialiased; }
+        .container { max-width:900px; margin:auto; }
+        .back { display:inline-block; color:var(--ink-faint); font-size:12.5px; font-weight:600; text-decoration:none; margin-bottom:24px; }
+        .back:hover { color:var(--accent); }
+        .eyebrow { font-size:11px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; color:var(--ink-faint); margin:0 0 8px; line-height:1.6; }
+        h1 { font-family:'Archivo Expanded','Archivo',Arial,sans-serif; font-size:28px; line-height:1.2; margin:0 0 12px; }
+        .route { color:var(--accent); font-size:14px; font-weight:600; line-height:1.6; margin:0 0 12px; }
+        .lede { color:var(--ink-soft); font-size:15px; line-height:1.65; max-width:68ch; margin:0; }
+        .strip { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); background:var(--card-bg); border:1px solid var(--line); border-radius:14px; margin:26px 0 30px; overflow:hidden; }
+        .strip div { padding:16px; }
+        .strip div+div { border-left:1px solid var(--line); }
+        .strip dt { font-size:10px; text-transform:uppercase; letter-spacing:.12em; color:var(--ink-faint); margin-bottom:6px; }
+        .strip dd { margin:0; font-weight:600; font-size:15px; line-height:1.4; }
+        section { margin-bottom:32px; }
+        h2 { font-family:'Archivo Expanded','Archivo',Arial,sans-serif; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:var(--deep); padding-bottom:10px; border-bottom:2px solid var(--deep); margin:0; }
+        .h2-sub { font-size:13px; color:var(--ink-faint); line-height:1.6; margin:10px 0 18px; }
+        .photo-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+        figure { margin:0; overflow:hidden; border:1px solid var(--line); border-radius:12px; background:var(--card-bg); }
+        .photo-link { display:block; background:#e2e6e9; }
+        .photo-link img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:contain; }
+        .panorama { grid-column:1/-1; }
+        .panorama img { aspect-ratio:auto; }
+        figcaption { padding:12px 14px; font-size:13px; color:var(--ink-soft); line-height:1.5; }
+        .archive-note { background:var(--card-bg); border:1px solid var(--line); border-radius:12px; padding:20px; }
+        .archive-note p { color:var(--ink-soft); font-size:14px; line-height:1.6; }
+        .btn { display:inline-block; padding:12px 14px; font-size:12px; font-weight:600; text-decoration:none; color:var(--ink); border:1px solid var(--line); border-radius:8px; }
+        .btn:hover { color:var(--accent); border-color:var(--accent); }
+        a:focus-visible,button:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+        footer { max-width:900px; margin:40px auto 0; padding-top:18px; border-top:1px solid var(--line); text-align:center; color:var(--ink-faint); font-size:12.5px; line-height:1.6; }
+        .photo-viewer { width:min(1100px,96vw); max-width:96vw; max-height:94vh; padding:14px; border:0; border-radius:12px; background:#151b20; color:#fff; }
+        .photo-viewer::backdrop { background:rgb(0 0 0 / 85%); }
+        .viewer-toolbar { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:12px; }
+        .viewer-toolbar button { padding:10px 14px; min-height:44px; border:1px solid #65717b; border-radius:8px; color:#fff; background:transparent; cursor:pointer; font:inherit; }
+        .viewer-controls { display:flex; gap:8px; }
+        .viewer-image { display:block; max-width:100%; width:auto; height:auto; max-height:70vh; margin:auto; object-fit:contain; }
+        .viewer-caption { text-align:center; margin:14px 0 4px; font-size:14px; line-height:1.5; }
+        @media(max-width:560px) {
+            body { padding:26px 14px 30px; }
+            h1 { font-size:23px; }
+            .strip { grid-template-columns:repeat(2,minmax(0,1fr)); }
+            .strip div:nth-child(odd) { border-left:0; }
+            .strip div:nth-child(n+3) { border-top:1px solid var(--line); }
+            .photo-grid { grid-template-columns:1fr; gap:14px; }
+            .photo-link img { aspect-ratio:auto; }
+            .viewer-toolbar { font-size:12px; }
+            .viewer-toolbar button { padding:10px; }
+        }
+
+        .ride-recap h3 { margin: 22px 0 8px; font-size: 15px; }
+        .ride-recap p { color: var(--ink-soft); font-size: 14px; line-height: 1.6; }
+        .ride-recap table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.4; }
+        .ride-recap th, .ride-recap td { padding: 9px 7px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+        .ride-recap thead th { color: var(--ink-soft); }
+        @media (max-width: 560px) {
+            .ride-recap table { font-size: 12px; }
+            .ride-recap th, .ride-recap td { padding: 8px 4px; }
+        }
+    </style>
+</head>
+<body>
+<main class="container">
+    <a class="back" href="./">&#8592; All trips</a>
+    <header>
+        <p class="eyebrow">Ridden · 5–6 December 2026</p>
+        <h1>Tenterfield Ride &amp; Drive</h1>
+        <p class="route">Cornubia → Woodenbong → Liston → Tenterfield · home via Lions Road</p>
+        <p class="lede">Simon took the Yamaha FJR1300 and Shaun brought the Porsche 911 GT3. Saturday started with sunshine at Rathdowney, then bacon and eggs on one side of the table and pie and chips on the other at Woodenbong. We reached Tenterfield about an hour ahead of plan, with time to get the FJR under cover before the heavy rain.</p>
+        <p class="lede">Sunday started with coffee at The Little Nook. We stopped at Mallanganee Observatory, had breakfast in Kyogle and caught blue skies at Border Loop before taking Lions Road back into Queensland. Simon was home before 1 pm.</p>
+    </header>
+    <section id="photos" aria-labelledby="photos-heading">
+        <h2 id="photos-heading">Photos from the ride</h2>
+        <p class="h2-sub">Tap a photo to enlarge it. Use the arrows to browse, or Escape to close.</p>
+        <div class="photo-grid">
+            <figure>
+                <a class="photo-link" href="images/tenterfield-2026-rathdowney.webp" aria-label="Enlarge: The FJR and GT3 at Rathdowney">
+                    <img src="images/tenterfield-2026-rathdowney.webp" alt="Simon’s Yamaha FJR and Shaun’s Porsche GT3 parked in sunshine" width="750" height="1000" loading="lazy" decoding="async">
+                </a>
+                <figcaption>The FJR and GT3 at Rathdowney</figcaption>
+            </figure>
+            <figure>
+                <a class="photo-link" href="images/tenterfield-2026-woodenbong.webp" aria-label="Enlarge: Breakfast or lunch at Woodenbong? Both.">
+                    <img src="images/tenterfield-2026-woodenbong.webp" alt="Bacon and eggs on one plate and pie and chips on the other" width="750" height="1000" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Breakfast or lunch at Woodenbong? Both.</figcaption>
+            </figure>
+            <figure>
+                <a class="photo-link" href="images/tenterfield-2026-tenterfield-rain.webp" aria-label="Enlarge: FJR under cover in Tenterfield">
+                    <img src="images/tenterfield-2026-tenterfield-rain.webp" alt="The Yamaha FJR parked under cover as rain wets the street" width="750" height="1000" loading="lazy" decoding="async">
+                </a>
+                <figcaption>FJR under cover in Tenterfield</figcaption>
+            </figure>
+            <figure>
+                <a class="photo-link" href="images/tenterfield-2026-mallanganee.webp" aria-label="Enlarge: Sunday sunshine at Mallanganee Observatory">
+                    <img src="images/tenterfield-2026-mallanganee.webp" alt="The curved metal rings of Mallanganee Observatory under blue skies" width="750" height="1000" loading="lazy" decoding="async">
+                </a>
+                <figcaption>Sunday sunshine at Mallanganee Observatory</figcaption>
+            </figure>
+            <figure>
+                <a class="photo-link" href="images/tenterfield-2026-border-loop.webp" aria-label="Enlarge: The view from Border Loop Lookout">
+                    <img src="images/tenterfield-2026-border-loop.webp" alt="Forested ranges beyond the Border Loop Lookout sign" width="1000" height="750" loading="lazy" decoding="async">
+                </a>
+                <figcaption>The view from Border Loop Lookout</figcaption>
+            </figure>
+        </div>
+    </section>
+<section class="ride-recap" id="tenterfield-recap" aria-labelledby="tenterfield-recap-heading">
+<h2 id="tenterfield-recap-heading">Option C vs what we actually did</h2>
+<h3>Saturday | Woodenbong and Liston</h3>
+<table><thead><tr><th scope="col">Stop</th><th scope="col">Option C</th><th scope="col">Actual</th></tr></thead><tbody>
+<tr><th scope="row">Cornubia 7-Eleven</th><td>8 am QLD revised meetup</td><td>8:02 am QLD arrival. The original card started at Wellington Point; actual departure wasn’t recorded.</td></tr>
+<tr><th scope="row">Rathdowney</th><td>9:45 am QLD</td><td>9:18 am QLD · 27 min early</td></tr>
+<tr><th scope="row">Woodenbong</th><td>11:45 am NSW</td><td>11:12 am NSW · 33 min early</td></tr>
+<tr><th scope="row">Liston</th><td>1:50 pm NSW</td><td>By 12:56 pm NSW · at least 54 min early</td></tr>
+<tr><th scope="row">Tenterfield</th><td>2:30–2:50 pm NSW</td><td>1:36 pm NSW · 54–74 min early</td></tr>
+</tbody></table>
+<p>Heavy rain was reported at 2:36 pm NSW, right in the original arrival window.</p>
+<h3>Sunday | Mallanganee and Border Loop</h3>
+<table><thead><tr><th scope="col">Stop</th><th scope="col">Option C</th><th scope="col">Actual</th></tr></thead><tbody>
+<tr><th scope="row">The Little Nook, Tenterfield</th><td>8 am NSW departure</td><td>Coffee by 6:51 am NSW. Actual departure wasn’t recorded.</td></tr>
+<tr><th scope="row">Mallanganee Lookout and Observatory</th><td>9:40 am NSW at the turn-off</td><td>By 9:18 am NSW</td></tr>
+<tr><th scope="row">Peter’s Food Hall, Kyogle</th><td>11:10 am NSW lunch stop</td><td>Breakfast by 10:20 am NSW</td></tr>
+<tr><th scope="row">Border Loop Lookout</th><td>12:45 pm NSW</td><td>By 11:44 am NSW · at least 1 hr early</td></tr>
+<tr><th scope="row">Beaudesert</th><td>Pass through</td><td>Servo stop by 11:52 am QLD</td></tr>
+<tr><th scope="row">Home (QLD)</th><td>2:30–3:00 pm QLD</td><td>12:58 pm QLD · about 1½–2 hours early</td></tr>
+</tbody></table>
+<p>The Garmin trace shows the return through the Lions Road corridor after Border Loop.</p>
+<p>Times are local. “By” means a check-in, photo or receipt confirms we were there by that time. The original Option C ride card below remains the plan; this recap records confirmed stops rather than a full GPS track.</p>
+</section>
+    <section class="archive-note" aria-labelledby="plan-heading">
+        <h2 id="plan-heading">Original Option C ride card</h2>
+        <a class="btn" href="pdf/tenterfield-ride-card-option-c-2026.pdf">Two-day ride card · PDF</a>
+    </section>
+</main>
+<dialog class="photo-viewer" aria-label="Tenterfield ride photo gallery">
+    <div class="viewer-toolbar">
+        <span class="viewer-counter" aria-live="polite"></span>
+        <div class="viewer-controls">
+            <button type="button" data-photo="prev" aria-label="Previous photo">&#8592;</button>
+            <button type="button" data-photo="next" aria-label="Next photo">&#8594;</button>
+            <button type="button" data-photo="close" autofocus>Close</button>
+        </div>
+    </div>
+    <img class="viewer-image" alt="">
+    <p class="viewer-caption" aria-live="polite"></p>
+</dialog>
+<script>
+(() => {
+    const viewer = document.querySelector('.photo-viewer');
+    if (!viewer || typeof viewer.showModal !== 'function') return;
+    const links = Array.from(document.querySelectorAll('.photo-link'));
+    const image = viewer.querySelector('.viewer-image');
+    let current = 0;
+    let previousOverflow = '';
+    function show(index) {
+        current = (index + links.length) % links.length;
+        const link = links[current];
+        image.src = link.href;
+        image.alt = link.querySelector('img').alt;
+        viewer.querySelector('.viewer-caption').textContent = link.parentElement.querySelector('figcaption').textContent;
+        viewer.querySelector('.viewer-counter').textContent = (current + 1) + ' / ' + links.length;
+    }
+    links.forEach((link, index) => link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        show(index);
+        previousOverflow = document.body.style.overflow;
+        document.body.style.overflow = 'hidden';
+        viewer.showModal();
+    }));
+    viewer.querySelector('[data-photo="prev"]').addEventListener('click', () => show(current - 1));
+    viewer.querySelector('[data-photo="next"]').addEventListener('click', () => show(current + 1));
+    viewer.querySelector('[data-photo="close"]').addEventListener('click', () => viewer.close());
+    viewer.addEventListener('close', () => { document.body.style.overflow = previousOverflow; });
+    viewer.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+            event.preventDefault();
+            show(current + (event.key === 'ArrowRight' ? 1 : -1));
+        }
+    });
+    viewer.addEventListener('click', event => {
+        const box = viewer.getBoundingClientRect();
+        if (event.target === viewer && (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom)) viewer.close();
+    });
+})();
+</script>
+
+</body>
+</html>
