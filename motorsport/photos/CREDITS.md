@@ -2,6 +2,32 @@
 
 Each entry below records its individual creator, source page, exact Creative Commons licence/version, modification disclosure and check date. These are historical archive images, not photographs of the latest races.
 
+## Added in v26 — 7 December 2026
+
+### Formula 1: British Grand Prix, Silverstone, 2024
+
+- File: `piastri-silverstone-2024-20261207.jpg` (960 × 553, 111,231 bytes).
+- Creator: **Jen Ross**.
+- Source: [2024 British Grand Prix, Piastri (1).jpg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Piastri_(1).jpg).
+- Exact licence: **Creative Commons Attribution 2.0 Generic (CC BY 2.0)**.
+- Licence: https://creativecommons.org/licenses/by/2.0/
+- The individual Commons file page identifies the creator, event and date, and records FlickreviewR 2's confirmation of the Flickr licence on 5 November 2024. Checked 7 December 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `97d56d1a5dce2980d6d4ec14312676add7fff9483033890320b7bf7a75c54220`.
+
+### MotoGP: European Grand Prix at Valencia, 2020
+
+- File: `binder-bradl-valencia-2020-20261207.jpg` (960 × 640, 130,760 bytes).
+- Creator: **Box Repsol**.
+- Source: [Brad Binder and Stefan Bradl 2020 Europe.jpg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Brad_Binder_and_Stefan_Bradl_2020_Europe.jpg).
+- Exact licence: **Creative Commons Attribution 2.0 Generic (CC BY 2.0)**.
+- Licence: https://creativecommons.org/licenses/by/2.0/
+- The individual Commons file page identifies the creator, riders, 2020 European Grand Prix context and licence, and records FlickreviewR 2's confirmation on 7 December 2020. Checked 7 December 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `6f51999f8363af817e6fd6f02c9e0706401231258ab9c1cf01622efe4379dcfb`.
+
+Every prior image and credit remains in place because archived dashboard pages still reference those files. No creator, subject, team or organiser endorsement is implied.
+
 ## Max Verstappen at Silverstone, 2024
 
 - Local file: verstappen-silverstone-2024.jpg

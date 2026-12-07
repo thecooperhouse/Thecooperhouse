@@ -1,5 +1,19 @@
 # Reproducible championship estimates
 
+## 7 December 2026 calculation
+
+Version `weekend-bootstrap-1.0.9` adds the final Abu Dhabi Formula 1 weekend and records the FIA-published final classification and championship tables, including their notice that the order remains subject to McLaren's notice of intention to appeal Stewards' Document 62. The empirical method is unchanged.
+
+Both 2026 championship seasons are complete, so there are zero remaining Grands Prix, Sprints and maximum available points. The program still executed 200,000 trials for each championship, using seeds F1 `20261207` and MotoGP `20261208`; the already-clinched champions won every recorded path. Formula 1 constructors used the same 200,000 driver-outcome paths. Mathematical eligibility, maximum points and simulated chances remain separate fields even though no future weekend is sampled.
+
+Run:
+
+```bash
+python championship_model.py --inputs inputs-2026-12-07.json --output reproduced.json --simulations 200000 --seed 20261207 --moto-seed 20261208 --half-life 5 --concentration 15 --batch-size 10000
+```
+
+The saved output records the UTC calculation time, runtime, Python and NumPy versions, code/input hashes, seeds, trial counts, parameters, rolling held-out GP diagnostics and all invariants. A second identical run matched every substantive output after excluding timestamp and runtime. Because no completed-championship calibration set is included, the diagnostics remain limited race-level checks rather than evidence that the model is calibrated.
+
 ## 30 November 2026 calculation
 
 Version `weekend-bootstrap-1.0.8` adds the completed Qatar Formula 1 and Valencia MotoGP weekends. The empirical method is unchanged; the assumption wording now refers to remaining-event entry overrides. Official final classifications, penalties and complete standings reconcile before the trials run.
@@ -77,11 +91,11 @@ The output records model version, UTC calculation time, elapsed seconds, Python/
 
 ## Inputs and rules
 
-- Twenty completed 2026 F1 GPs, nineteen completed MotoGP GPs, six completed F1 Sprints and twenty completed MotoGP Sprints. The Australian MotoGP Sprint is followed by a cancelled GP and is therefore recorded as a partial round. All published session points reconcile with current standings; F1 driver and constructor totals also reconcile. Final results and penalties are used.
+- Twenty-three completed 2026 F1 GPs, twenty-one completed MotoGP GPs, six completed F1 Sprints and twenty-two completed MotoGP Sprints. The Australian MotoGP Sprint is followed by a cancelled GP and is therefore recorded as a partial round. All published session points reconcile with final standings; F1 driver and constructor totals also reconcile. Final results and penalties are used. The Abu Dhabi F1 order is the FIA-published position as at 7 December and is explicitly marked subject to the recorded appeal notice.
 - F1 GP scoring: 25, 18, 15, 12, 10, 8, 6, 4, 2, 1. Sprint: 8 through 1. No fastest-lap bonus. Source: FIA 2026 General Provisions issue 03, articles A2.1–A2.2; Sporting Regulations issue 08 for classification rules.
 - MotoGP GP scoring: 25, 20, 16, 13, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1. Sprint: 12, 9, 7, 6, 5, 4, 3, 2, 1. Source: FIM Grand Prix Sporting Regulations updated 13 September 2026, article 1.28.
 - F1 championship ties compare counts of GP first places, then second places and so on, followed by qualifying counts under article A2.1.4(c). MotoGP compares GP finishing counts, excluding Sprint placings, then the latest date of the highest achieved GP place under article 1.28.7. Any unresolved simulated tie is explicitly counted rather than randomly assigned.
-- Three F1 GPs and no F1 Sprints remain in these inputs; two MotoGP GPs and two Sprints remain. All future sessions are assumed to run for full points. Reduced-distance points and future calendar changes require refreshed inputs/model handling.
+- No 2026 F1 or MotoGP championship session remains in the latest inputs. Earlier dated inputs retain their then-current calendars and assumptions for reproducibility.
 
 ## How the simulation works
 

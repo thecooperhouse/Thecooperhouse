@@ -8,7 +8,7 @@ const evidence=path.resolve(process.env.RACEBOARD_EVIDENCE||'/tmp/raceboard-brow
 let activeBrowser,activePage;
 async function main(){
  require('./check_qatar_2026.cjs').check(root);
- const currentCheck=require('./check_2026_11_30.cjs');currentCheck.check(root);
+ const currentCheck=require('./check_2026_12_07.cjs');currentCheck.check(root);
  const browser=activeBrowser=await chromium.launch({headless:true,executablePath:process.env.RACEBOARD_CHROMIUM||undefined});
  const context=await browser.newContext({viewport:{width:1280,height:1000}});
  context.setDefaultTimeout(15000);
@@ -54,7 +54,8 @@ async function main(){
  assert.equal(await page.locator('#panel-f1 .race:not(.latest)').first().isVisible(),true);
  assert((await page.locator('#panel-moto .next-up').innerText()).includes('2026 season complete'));
  assert((await page.locator('#moto-calendar').innerText()).includes('no championship rounds remain'));
- assert((await page.locator('#panel-f1 .next-up').innerText()).includes('Sun 6 Dec · 11:00 PM'));
+ assert((await page.locator('#panel-f1 .next-up').innerText()).includes('2026 season complete'));
+ assert((await page.locator('#f1-calendar').innerText()).includes('no championship rounds remain'));
  await page.screenshot({path:path.join(evidence,'desktop-hidden.png')});
  // Reach the watched control using the actual Tab order, not programmatic focus.
  async function tabToWatched(key){
@@ -78,12 +79,12 @@ async function main(){
  assert((await gateState('moto')).every(x=>!x.revealed&&x.hidden&&x.inert));
  await page.reload();assert.equal(await page.locator('#watched-f1').isChecked(),true);
  assert((await gateState('f1')).every(x=>x.revealed&&!x.hidden&&!x.inert));
- const qatar=page.locator('#f1-races .race').filter({has:page.locator('.gp',{hasText:'Qatar GP'})});
- const qatarRaceTable=qatar.locator('table.classification').first();
- const qatarRows=await qatarRaceTable.locator('tbody tr').evaluateAll(rows=>rows.map(r=>[r.cells[0].textContent,r.querySelector('.entrant-name').textContent,Number(r.cells[3].textContent),r.querySelector('.result-detail').textContent]));
- assert.deepEqual(qatarRows,currentCheck.f1RaceExpected.map(([p,n,,pts,s])=>[p?String(p):s,n,pts,s]));
- await qatar.locator('details').first().locator('summary').click();
- await qatarRaceTable.scrollIntoViewIfNeeded();await qatarRaceTable.screenshot({path:path.join(evidence,'qatar-race-desktop.png')});
+ const abuDhabi=page.locator('#f1-races .race').filter({has:page.locator('.gp',{hasText:'Abu Dhabi GP'})});
+ const abuDhabiRaceTable=abuDhabi.locator('table.classification').first();
+ const abuDhabiRows=await abuDhabiRaceTable.locator('tbody tr').evaluateAll(rows=>rows.map(r=>[r.cells[0].textContent,r.querySelector('.entrant-name').textContent,Number(r.cells[3].textContent),r.querySelector('.result-detail').textContent]));
+ assert.deepEqual(abuDhabiRows,currentCheck.f1RaceExpected.map(([p,n,,pts,s])=>[p?String(p):s,n,pts,s]));
+ await abuDhabi.locator('details').first().locator('summary').click();
+ await abuDhabiRaceTable.scrollIntoViewIfNeeded();await abuDhabiRaceTable.screenshot({path:path.join(evidence,'abu-dhabi-race-desktop.png')});
  await page.locator('#f1-title-summary').scrollIntoViewIfNeeded();await page.screenshot({path:path.join(evidence,'desktop-analysis.png')});
  await tabToWatched('f1');await page.keyboard.press('Space');assert((await gateState('f1')).every(x=>!x.revealed&&x.hidden&&x.inert));
  await page.reload();assert.equal(await page.locator('#watched-f1').isChecked(),false);
@@ -156,7 +157,7 @@ async function main(){
  result.page_sha256=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'motorsport/index.html'))).digest('hex');
  result.playwright_version=require(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES?process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES+'/playwright/package.json':'playwright/package.json').version;
  result.checks.push('Tab and Shift+Tab reach both watched controls','visible keyboard focus','Space reveals and hides both series');
- result.checks.push('Qatar 2026 MotoGP restarted Sprint regression remains correct','Qatar F1 final race order, points, statuses and fastest lap match official reference','Valencia complete Sprint and GP order, points, timings and DNF match official reference','Sprint, GP race-lap and qualifying records remain distinct','standings totals, input/page/forecast consistency and Brisbane date rollovers','completed-season empty calendar and no-next-session state','new photo hashes, licence labels and image decoding','exact prior-page archive hash');
+ result.checks.push('Qatar 2026 MotoGP restarted Sprint regression remains correct','Abu Dhabi F1 final race order, points, statuses, penalties and fastest lap match the FIA-published reference','Valencia complete Sprint and GP order, points, timings and DNF match official reference','Sprint, GP race-lap and qualifying records remain distinct','standings totals and input/page/forecast consistency','both completed-season empty calendars and no-next-session state','new photo hashes, licence labels and image decoding','exact prior-page archive hash','FIA appeal notice remains visible with the published Formula 1 order');
  fs.writeFileSync(path.join(evidence,'checks.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
  await browser.close();
 }
