@@ -1,0 +1,74 @@
+{
+  "checked_at_utc": "2026-12-07T02:14:47.437Z",
+  "status": "passed",
+  "candidate_commit": "44775c29c9ea2b067117560268b48dc6e6f914a8",
+  "pull_request": "https://github.com/thecooperhouse/Thecooperhouse/pull/15",
+  "workflow": {
+    "name": "Motorsport browser validation",
+    "run_id": 47734147992,
+    "run_url": "https://github.com/thecooperhouse/Thecooperhouse/actions/runs/47734147992",
+    "job_id": 146350131539,
+    "conclusion": "success",
+    "artifact_id": 16022759536,
+    "artifact_digest": "sha256:cdf025ba66764e62c3f5421ece706abb03e74852b29c8bc8d82f06c013ce303d"
+  },
+  "environment": {
+    "browser": "Chromium 156.0.8078.4",
+    "playwright": "1.64.1",
+    "viewports": [
+      "1280x1000",
+      "390x844",
+      "320x844"
+    ]
+  },
+  "page_sha256": "f3225883c2983962927de2a16a585404a54b05baac114c86d2d3d1f9ecdccd9a",
+  "automated_checks": [
+    "JavaScript execution without page errors",
+    "one watched checkbox per series",
+    "latest race or Sprint, standings, news and analysis hidden and inert by default",
+    "keyboard Tab and Shift+Tab reach both watched controls with visible focus",
+    "Space reveals and hides each series independently",
+    "Arrow keys plus Home and End operate the series tabs",
+    "event-specific watched persistence does not reveal a new event",
+    "blocked, malformed and legacy storage defaults remain spoiler-safe",
+    "older results remain accessible",
+    "both replacement images decode at their declared dimensions",
+    "desktop and mobile layouts have no page overflow",
+    "hidden spoiler content is excluded from accessibility and focus trees",
+    "official standings and analysis rows match the dated independent reference",
+    "Abu Dhabi Formula 1 final order, points, penalties and fastest lap match the FIA-published reference",
+    "Valencia MotoGP Sprint and Grand Prix classifications remain complete",
+    "Sprint, Grand Prix fastest lap and historical race or qualifying records remain distinct",
+    "driver, rider and constructor totals reconcile with the saved model inputs",
+    "200,000 trials per championship, seeds, hashes, zero-remaining-points state and all model invariants match",
+    "the FIA appeal notice remains displayed with the currently published Formula 1 order",
+    "the exact v25 archive and both new licensed photo hashes match"
+  ],
+  "visual_review": {
+    "status": "passed",
+    "reviewed": [
+      "desktop-hidden.png",
+      "abu-dhabi-race-desktop.png",
+      "desktop-analysis.png",
+      "mobile-390-hidden.png",
+      "mobile-390-analysis.png",
+      "mobile-390-moto.png",
+      "mobile-320-hidden.png",
+      "mobile-320-analysis.png",
+      "mobile-320-moto.png"
+    ],
+    "notes": "Desktop and mobile screenshots show intact spoiler protection, readable classifications and analysis tables, visible keyboard focus, correctly proportioned photographs and no clipping or horizontal page overflow."
+  },
+  "source_and_model_review": {
+    "formula_1": "FIA final classification and championship points documents published 6 December 2026, plus the official Car 1 decision and Formula 1 result page, were checked on 7 December. The currently published order is explicitly marked subject to McLaren's notice of intention to appeal Stewards' Document 62.",
+    "motogp": "The final 2026 riders table, Valencia classifications and calendar status were rechecked; no 2026 championship session remains.",
+    "model": "weekend-bootstrap-1.0.9 ran 200,000 trials per championship with seeds 20261207 and 20261208. A second run matched all substantive output after excluding timestamp and runtime.",
+    "photos": "Both individual Wikimedia Commons file pages were checked for creator, event context and Creative Commons Attribution 2.0 Generic licensing before the 960-pixel files were downloaded and visually inspected."
+  },
+  "limitations": [
+    "The Formula 1 classification and affected championship order may change if the recorded appeal process produces a later official decision.",
+    "The browser harness deliberately blocks external network requests, so third-party destination availability is supported by same-day source retrieval rather than click-through inside the harness.",
+    "No physical screen-reader audit was performed; automated accessibility-tree, focus, keyboard and semantic checks passed.",
+    "The experimental model has race-level rolling diagnostics but no completed-championship calibration set."
+  ]
+}
