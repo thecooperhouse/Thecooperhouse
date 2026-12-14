@@ -2,6 +2,32 @@
 
 Each entry below records its individual creator, source page, exact Creative Commons licence/version, modification disclosure and check date. These are historical archive images, not photographs of the latest races.
 
+## Added in v27 — 14 December 2026
+
+### Formula 1: British Grand Prix, Silverstone, 2024
+
+- File: `russell-silverstone-2024-20261214.jpg` (960 × 543, 109,362 bytes).
+- Creator: **Jen Ross**.
+- Source: [2024 British Grand Prix, Russell (3).jpg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_British_Grand_Prix,_Russell_(3).jpg).
+- Exact licence: **Creative Commons Attribution 2.0 Generic (CC BY 2.0)**.
+- Licence: https://creativecommons.org/licenses/by/2.0/
+- The individual Commons file page identifies the creator, 2024 British Grand Prix context and capture date, and records FlickreviewR 2’s confirmation of the Flickr licence on 5 November 2024. Checked 14 December 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `5591749e8f27c0bba8f7d4c26322a61421b9208ee0737c26fd4f3c1773d8011f`.
+
+### MotoGP: Czech Republic Grand Prix, Brno, 2019
+
+- File: `marquez-pack-brno-2019-20261214.jpg` (960 × 640, 201,106 bytes).
+- Creator: **Box Repsol**.
+- Source: [Marc Márquez leads the pack 2019 Brno.jpeg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Marc_M%C3%A1rquez_leads_the_pack_2019_Brno.jpeg).
+- Exact licence: **Creative Commons Attribution 2.0 Generic (CC BY 2.0)**.
+- Licence: https://creativecommons.org/licenses/by/2.0/
+- The individual Commons file page identifies the creator, riders and opening-lap context at the 2019 Czech Republic Grand Prix. Checked 14 December 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `412a41a94a1f047113c8b27ba8bf37ec9a984ea4015726558c834794ce7d1289`.
+
+Every prior image and credit remains in place because archived dashboard pages still reference those files. No creator, subject, team or organiser endorsement is implied.
+
 ## Added in v26 — 7 December 2026
 
 ### Formula 1: British Grand Prix, Silverstone, 2024
