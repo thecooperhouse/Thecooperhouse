@@ -1,0 +1,78 @@
+{
+  "checked_at_utc": "2026-12-14T02:13:17.558Z",
+  "status": "passed",
+  "candidate_commit": "d096fbc33c0fd17873213161fedff28ea08a7916",
+  "candidate_branch": "motorsport-2026-12-14-v27",
+  "workflow": {
+    "name": "Motorsport browser validation",
+    "run_id": 49196798024,
+    "run_url": "https://github.com/thecooperhouse/Thecooperhouse/actions/runs/49196798024",
+    "job_id": 151344595898,
+    "conclusion": "success",
+    "artifact_id": 16710608161,
+    "artifact_digest": "sha256:1ae01189f835081902c6fea17db3542a7471411183de1f179a07a648a3afec57"
+  },
+  "environment": {
+    "browser": "Chromium 156.0.8078.4",
+    "playwright": "1.64.1",
+    "viewports": [
+      "1280x1000",
+      "390x844",
+      "320x844"
+    ]
+  },
+  "page_sha256": "7c148ff89dee67581d44393468c03c6b11249e9990d12fbe3d1750f19174aea9",
+  "automated_checks": [
+    "JavaScript execution without page errors",
+    "one watched checkbox per series",
+    "latest race or Sprint, standings, news and analysis hidden and inert by default",
+    "keyboard Tab and Shift+Tab reach both watched controls with visible focus",
+    "Space reveals and hides each series independently",
+    "Arrow keys plus Home and End operate the series tabs",
+    "event-specific watched persistence does not reveal a new event",
+    "blocked, malformed and legacy storage defaults remain spoiler-safe",
+    "older results remain accessible",
+    "both replacement images decode at their declared dimensions",
+    "desktop and mobile layouts have no page overflow",
+    "hidden spoiler content is excluded from accessibility and focus trees",
+    "official standings and analysis rows match the dated independent reference",
+    "Abu Dhabi Formula 1 final order, points, penalties and fastest lap match the FIA-published reference",
+    "Valencia MotoGP Sprint and Grand Prix classifications remain complete",
+    "Sprint, Grand Prix fastest lap and historical race or qualifying records remain distinct",
+    "driver, rider and constructor totals reconcile with the saved model inputs",
+    "200,000 trials per championship, seeds, hashes, zero-remaining-points state and all model invariants match",
+    "the FIA Right of Review decision is displayed and the stale appeal warning is absent",
+    "the exact v26 archive and both new licensed photo hashes match"
+  ],
+  "visual_review": {
+    "status": "passed_with_artifact_access_limitation",
+    "reviewed": [
+      "live candidate desktop: Formula 1 hidden default and replacement photograph",
+      "live candidate desktop: MotoGP tab, hidden default and replacement photograph"
+    ],
+    "generated_by_workflow": [
+      "desktop-hidden.png",
+      "abu-dhabi-race-desktop.png",
+      "desktop-analysis.png",
+      "mobile-390-hidden.png",
+      "mobile-390-analysis.png",
+      "mobile-390-moto.png",
+      "mobile-320-hidden.png",
+      "mobile-320-analysis.png",
+      "mobile-320-moto.png"
+    ],
+    "notes": "The candidate was visually inspected in the cloud at desktop width; both replacement photographs and protected defaults rendered correctly. The pinned Playwright run generated all desktop and mobile evidence and passed its layout assertions. The artifact ZIP was listed with a valid digest, but repeated attempts to materialise it for separate manual screenshot inspection returned a transient 503 from the file-transfer service."
+  },
+  "source_and_model_review": {
+    "formula_1": "FIA final classification and championship points documents were rechecked. Stewards’ Document 67, published 12 December, rejects the Right of Review petition in a non-appealable decision; the classification and standings are unchanged.",
+    "motogp": "The official final 2026 riders table, Valencia Sprint and Grand Prix classifications and completed calendar status were rechecked on 14 December.",
+    "model": "weekend-bootstrap-1.0.10 ran 200,000 trials per championship with seeds 20261214 and 20261215. A second run matched every substantive output after excluding timestamp and runtime.",
+    "photos": "Both individual Wikimedia Commons file pages were checked for creator, event context and Creative Commons Attribution 2.0 Generic licensing before the 960-pixel files were downloaded and visually inspected."
+  },
+  "limitations": [
+    "The browser harness deliberately blocks external network requests, so third-party destination availability is supported by same-day source retrieval rather than click-through inside the harness.",
+    "The workflow artifact was created and its digest recorded, but its ZIP could not be materialised for a second manual review because the transfer service repeatedly returned HTTP 503; direct desktop visual inspection and the automated desktop/mobile assertions passed.",
+    "No physical screen-reader audit was performed; automated accessibility-tree, focus, keyboard and semantic checks passed.",
+    "The experimental model has race-level rolling diagnostics but no completed-championship calibration set."
+  ]
+}
