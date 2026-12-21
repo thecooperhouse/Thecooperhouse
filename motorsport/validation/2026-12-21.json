@@ -1,0 +1,77 @@
+{
+  "checked_at_utc": "2026-12-21T02:08:37.919Z",
+  "status": "passed",
+  "candidate_commit": "46b896c7dbe89ee2d2bc49306183e754ba08cbe2",
+  "candidate_branch": "motorsport-2026-12-21-v28",
+  "workflow": {
+    "name": "Motorsport browser validation",
+    "run_id": 50712103740,
+    "run_url": "https://github.com/thecooperhouse/Thecooperhouse/actions/runs/50712103740",
+    "job_id": 156484705991,
+    "conclusion": "success",
+    "artifact_id": 17400502374,
+    "artifact_digest": "sha256:c2c9a8fcb26e774b8ca5d7a06c3f2ed48e2c5d088dd8afb0d5394e60998bd243"
+  },
+  "environment": {
+    "browser": "Chromium 156.0.8078.4",
+    "playwright": "1.64.1",
+    "viewports": [
+      "1280x1000",
+      "390x844",
+      "320x844"
+    ]
+  },
+  "page_sha256": "d633b235a71da54692f553f37ab4b003c330809becc61ce7c3846535ca098c85",
+  "automated_checks": [
+    "JavaScript execution without page errors",
+    "one watched checkbox per series",
+    "latest race or Sprint, standings, news and analysis hidden and inert by default",
+    "keyboard Tab and Shift+Tab reach both watched controls with visible focus",
+    "Space reveals and hides each series independently",
+    "Arrow keys plus Home and End operate the series tabs",
+    "event-specific watched persistence does not reveal a new event",
+    "blocked, malformed and legacy storage defaults remain spoiler-safe",
+    "older results remain accessible",
+    "both replacement images decode at their declared dimensions",
+    "desktop and mobile layouts have no page overflow",
+    "hidden spoiler content is excluded from accessibility and focus trees",
+    "official standings and analysis rows match the dated independent reference",
+    "final Formula 1 and MotoGP classifications remain consistent with the official references",
+    "Qatar MotoGP restarted Sprint timing, penalties and classification remain correct",
+    "Sprint, Grand Prix fastest lap and historical race or qualifying records remain distinct",
+    "driver, rider and constructor totals reconcile with the saved model inputs",
+    "200,000 trials per championship, seeds, hashes, zero-remaining-points state and all model invariants match",
+    "both completed-season calendars correctly show no remaining event or session",
+    "the exact v27 archive and both new licensed photo hashes match"
+  ],
+  "visual_review": {
+    "status": "passed",
+    "reviewed": [
+      "candidate desktop: Formula 1 protected default, replacement photograph and attribution",
+      "candidate desktop: MotoGP protected default, replacement photograph and attribution"
+    ],
+    "generated_by_workflow": [
+      "desktop-hidden.png",
+      "abu-dhabi-race-desktop.png",
+      "desktop-analysis.png",
+      "mobile-390-hidden.png",
+      "mobile-390-analysis.png",
+      "mobile-390-moto.png",
+      "mobile-320-hidden.png",
+      "mobile-320-analysis.png",
+      "mobile-320-moto.png"
+    ],
+    "notes": "The candidate was manually inspected in the cloud at desktop width. Both photographs, visible credits, panel tabs and protected defaults rendered correctly. The pinned browser run generated the desktop and mobile evidence and passed every layout, keyboard and spoiler assertion."
+  },
+  "source_and_model_review": {
+    "formula_1": "The FIA final classification and championship points documents and completed calendar state were rechecked on 21 December. Confirmed official post-season team and launch announcements were refreshed.",
+    "motogp": "The official final riders table, Valencia Sprint and Grand Prix classifications, completed calendar state and confirmed 2027 personnel announcement were rechecked on 21 December.",
+    "model": "weekend-bootstrap-1.0.11 ran 200,000 trials per championship with seeds 20261221 and 20261222. A second run matched every substantive output after excluding timestamp and runtime.",
+    "photos": "Both individual Wikimedia Commons file pages were checked for creator, historical event context and Creative Commons Attribution 2.0 Generic licensing before the 960-pixel files were downloaded and visually inspected."
+  },
+  "limitations": [
+    "The browser harness deliberately blocks external network requests, so third-party destination availability is supported by same-day source retrieval rather than click-through inside the harness.",
+    "No physical screen-reader audit was performed; automated accessibility-tree, focus, keyboard and semantic checks passed.",
+    "The experimental model has race-level rolling diagnostics but no completed-championship calibration set."
+  ]
+}
