@@ -137,6 +137,14 @@ Tracks are exchangeable; there is no track-specific pace forecast, weather model
 
 Future runs must refresh official inputs, review substitute mappings and calendar/rules changes, rerun at least 200,000 trials per championship, archive dated inputs/outputs, and repeat meaningful checks before publishing.
 
+## 21 December 2026 run
+
+- Model version: `weekend-bootstrap-1.0.11` (method unchanged).
+- Inputs: `inputs-2026-12-21.json`; outputs: `outputs-2026-12-21.json`.
+- Seeds: Formula 1 `20261221`; MotoGP `20261222`; 200,000 trials per championship.
+- Both 2026 championships remain complete with zero remaining points. Final official standings, classifications and calendar status were rechecked; confirmed 2027 personnel announcements are news only and do not alter this settled-season calculation.
+- All scoring, standings, point-bound, countback, constructor-conservation, partial-round and one-champion invariants must pass with zero unresolved simulated ties before publication.
+
 ## 19 October 2026 run
 
 - Model version: `weekend-bootstrap-1.0.2` (method unchanged).

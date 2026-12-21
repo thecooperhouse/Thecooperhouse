@@ -8,7 +8,7 @@ const evidence=path.resolve(process.env.RACEBOARD_EVIDENCE||'/tmp/raceboard-brow
 let activeBrowser,activePage;
 async function main(){
  require('./check_qatar_2026.cjs').check(root);
- const currentCheck=require('./check_2026_12_14.cjs');currentCheck.check(root);
+ const currentCheck=require('./check_2026_12_21.cjs');currentCheck.check(root);
  const browser=activeBrowser=await chromium.launch({headless:true,executablePath:process.env.RACEBOARD_CHROMIUM||undefined});
  const context=await browser.newContext({viewport:{width:1280,height:1000}});
  context.setDefaultTimeout(15000);
@@ -157,7 +157,7 @@ async function main(){
  result.page_sha256=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,'motorsport/index.html'))).digest('hex');
  result.playwright_version=require(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES?process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES+'/playwright/package.json':'playwright/package.json').version;
  result.checks.push('Tab and Shift+Tab reach both watched controls','visible keyboard focus','Space reveals and hides both series');
- result.checks.push('Qatar 2026 MotoGP restarted Sprint regression remains correct','Abu Dhabi F1 final race order, points, statuses, penalties and fastest lap match the FIA-published reference','Valencia complete Sprint and GP order, points, timings and DNF match official reference','Sprint, GP race-lap and qualifying records remain distinct','standings totals and input/page/forecast consistency','both completed-season empty calendars and no-next-session state','new photo hashes, licence labels and image decoding','exact prior-page archive hash','FIA Right of Review decision is displayed and the stale appeal warning is absent');
+ result.checks.push('Qatar 2026 MotoGP restarted Sprint regression remains correct','Abu Dhabi F1 final race order, points, statuses, penalties and fastest lap match the FIA-published reference','Valencia complete Sprint and GP order, points, timings and DNF match official reference','Sprint, GP race-lap and qualifying records remain distinct','standings totals and input/page/forecast consistency','both completed-season empty calendars and no-next-session state','new photo hashes, licence labels and image decoding','exact prior-page archive hash','confirmed 2027 personnel news is sourced and displayed');
  fs.writeFileSync(path.join(evidence,'checks.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));
  await browser.close();
 }

@@ -1,5 +1,31 @@
 # Photo credits
 
+## Added in v28 — 21 December 2026
+
+### Formula 1: British Grand Prix, Silverstone, 2007
+
+- File: `fisichella-silverstone-2007-20261221.jpg` (960 × 643, 104,719 bytes).
+- Creator: **Martin Pettitt**.
+- Source: [Giancarlo Fisichella 2007 Britain.jpg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Giancarlo_Fisichella_2007_Britain.jpg).
+- Exact licence: **Creative Commons Attribution 2.0 Generic (CC BY 2.0)**.
+- Licence: https://creativecommons.org/licenses/by/2.0/
+- The individual Commons file page identifies Giancarlo Fisichella driving for Renault at the 2007 British Grand Prix, the creator and the licence; FlickreviewR confirmed the Flickr licence on 10 August 2007. Checked 21 December 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `75ea20a62bf3c73fff8e26f361f8a5a7d90b3d39cc8a14f1f7d12ffe64417cb7`.
+
+### MotoGP: Grand Prix of the Americas, COTA, 2018
+
+- File: `motogp-cota-2018-20261221.jpg` (960 × 720, 239,871 bytes).
+- Creator: **John Feinberg / J. Feinberg Photography**.
+- Source: [MotoGP 2018 at COTA (41637572091).jpg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MotoGP_2018_at_COTA_(41637572091).jpg).
+- Exact licence: **Creative Commons Attribution 2.0 Generic (CC BY 2.0)**.
+- Licence: https://creativecommons.org/licenses/by/2.0/
+- The individual Commons file page identifies the creator, date and 2018 Motorcycle Grand Prix of the Americas context; FlickreviewR 2 confirmed the Flickr licence on 16 February 2021. Checked 21 December 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `5de2004bcca0ad90cd1d484b5743978fbadab3e94bcf79681df68c3ae4d58136`.
+
+Every prior image and credit remains in place because archived dashboard pages still reference those files. No creator, subject, team or organiser endorsement is implied.
+
 Each entry below records its individual creator, source page, exact Creative Commons licence/version, modification disclosure and check date. These are historical archive images, not photographs of the latest races.
 
 ## Added in v27 — 14 December 2026
