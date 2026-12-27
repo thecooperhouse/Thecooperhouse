@@ -1,6 +1,6 @@
 # Photo credits
 
-The two photographs on the current page come from Wikimedia Commons and are new in edition v26 (21 December 2026). One is used under a Creative Commons Attribution-ShareAlike licence; the other has been dedicated to the public domain under CC0. Both licences were checked through the Commons API on 21 December 2026. These are archive images, not photos of recent matches.
+The two photographs on the current page come from Wikimedia Commons. They first appeared in edition v26 (21 December 2026) and are carried into v27 (28 December 2026) because Commons answered every request from this environment with HTTP 429 (too many requests) from 22:06 to 23:29 UTC on 27 December, so no replacement could be found or licence-checked. Under the owner's rule of 14 December, that is the only case in which last week's photos may stay. One is used under a Creative Commons Attribution-ShareAlike licence; the other has been dedicated to the public domain under CC0. Both licences were last checked through the Commons API on 21 December 2026. These are archive images, not photos of recent matches.
 
 ## Suncorp Stadium at night, 13 July 2022
 
@@ -11,8 +11,8 @@ The two photographs on the current page come from Wikimedia Commons and are new 
 - [Source and licensing record](https://commons.wikimedia.org/wiki/File:Suncorp_Stadium_Brisbane_Australia_01.jpg)
 - Changes: Wikimedia 1280px thumbnail, proportionally resized for display; no cropping, recolouring or other edits.
 - Licence: [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/)
-- Licence checked through the Commons API: 21 December 2026
-- Editions: footy edition v26 (21 December 2026)
+- Licence checked through the Commons API: 21 December 2026 (the 28 December check could not run: Commons rate-limited)
+- Editions: footy editions v26 and v27 (21 and 28 December 2026)
 
 ## Ben Wilmot at Loftus Road, 20 September 2025
 
@@ -23,8 +23,8 @@ The two photographs on the current page come from Wikimedia Commons and are new 
 - [Source and licensing record](https://commons.wikimedia.org/wiki/File:Ben_Wilmot_20092025_(2).jpg)
 - Changes: Wikimedia 1280px thumbnail, proportionally resized for display; no cropping, recolouring or other edits.
 - Licence: [Creative Commons CC0 1.0 Universal public-domain dedication](https://creativecommons.org/publicdomain/zero/1.0/). No attribution is required; the photographer is credited anyway.
-- Licence checked through the Commons API: 21 December 2026
-- Editions: footy edition v26 (21 December 2026)
+- Licence checked through the Commons API: 21 December 2026 (the 28 December check could not run: Commons rate-limited)
+- Editions: footy editions v26 and v27 (21 and 28 December 2026)
 
 ## Used in earlier editions
 
