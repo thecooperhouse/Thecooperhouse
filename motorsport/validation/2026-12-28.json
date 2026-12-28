@@ -1,0 +1,81 @@
+{
+  "checked_at_utc": "2026-12-28T02:09:06.490Z",
+  "status": "passed",
+  "candidate_commit": "9cdfef54655c8d48eeaeb801cc7a08d60fbac020",
+  "candidate_branch": "motorsport-2026-12-28-v29",
+  "workflow": {
+    "name": "Motorsport browser validation",
+    "run_id": 52207225575,
+    "run_url": "https://github.com/thecooperhouse/Thecooperhouse/actions/runs/52207225575",
+    "job_id": 161442432224,
+    "conclusion": "success",
+    "artifact_id": 18013954604,
+    "artifact_digest": "sha256:83d7a6edb4fa71e3fa5bcf13c8dda1f147d9df5bc41782f858606e02754d88da"
+  },
+  "environment": {
+    "browser": "Chromium 156.0.8078.4",
+    "playwright": "1.64.1",
+    "viewports": [
+      "1280x1000",
+      "390x844",
+      "320x844"
+    ]
+  },
+  "page_sha256": "1bf99f24979bf40cf2616e80f02ac273fe49dac1d58779e1d2688636898b6f1b",
+  "automated_checks": [
+    "JavaScript execution without page errors",
+    "one watched checkbox per series",
+    "latest race or Sprint, standings, news and analysis hidden and inert by default",
+    "keyboard Tab and Shift+Tab reach both watched controls with visible focus",
+    "Space reveals and hides each series independently",
+    "Arrow keys plus Home and End operate the series tabs",
+    "event-specific watched persistence does not reveal a new event",
+    "blocked, malformed and legacy storage defaults remain spoiler-safe",
+    "older results remain accessible",
+    "both replacement images decode at 960x640",
+    "desktop and mobile layouts have no page overflow",
+    "hidden spoiler content is excluded from accessibility and focus trees",
+    "official standings and analysis rows match the dated independent reference",
+    "final Formula 1 and MotoGP classifications remain consistent with the official references",
+    "Qatar MotoGP restarted Sprint timing, penalties and classification remain correct",
+    "Sprint, Grand Prix fastest lap and historical race or qualifying records remain distinct",
+    "driver, rider and constructor totals reconcile with the saved model inputs",
+    "200,000 trials per championship, seeds, hashes, zero-remaining-points state and all model invariants match",
+    "both completed-season calendars correctly show no remaining event or session",
+    "the exact v28 archive and both new licensed photo hashes match"
+  ],
+  "visual_review": {
+    "status": "passed",
+    "reviewed": [
+      "candidate desktop: Formula 1 protected default, replacement photograph and attribution",
+      "candidate desktop: MotoGP protected default, photograph caption and attribution",
+      "both source photograph files at their original 960x640 candidate dimensions"
+    ],
+    "generated_by_workflow": [
+      "desktop-hidden.png",
+      "abu-dhabi-race-desktop.png",
+      "desktop-analysis.png",
+      "moto-analysis.png",
+      "moto-standings.png",
+      "mobile-390-hidden.png",
+      "mobile-390-analysis.png",
+      "mobile-390-moto.png",
+      "mobile-320-hidden.png",
+      "mobile-320-analysis.png",
+      "mobile-320-moto.png"
+    ],
+    "notes": "The candidate Formula 1 view, image, credit, tabs and protected default were manually inspected in a cloud browser. The MotoGP panel, protected default and credit were also inspected; the third-party raw.githack preview did not return its lazy image even though the repository workflow decoded that exact file at 960x640 and captured desktop and mobile evidence. The source image itself was inspected separately. The live deployment will receive a final direct visual and image-load check."
+  },
+  "source_and_model_review": {
+    "formula_1": "The FIA final classification, championship-points document, post-season decision list and completed calendar were rechecked on 28 December. The FIA web classifications table still omitted Abu Dhabi, so the final championship-points document remains the authoritative standings source. A confirmed official team and partner announcement published on 23 December was added.",
+    "motogp": "The official final riders table, Valencia Sprint and Grand Prix classifications, completed calendar and confirmed 2027 rider announcement were rechecked on 28 December.",
+    "model": "weekend-bootstrap-1.0.12 ran 200,000 trials per championship with seeds 20261228 and 20261229. A second run matched every substantive output after excluding timestamp and runtime.",
+    "photos": "Both individual Wikimedia Commons file pages were checked for creator, historical event context and Creative Commons Attribution 2.0 Generic licensing before the 960-pixel files were saved and visually inspected."
+  },
+  "limitations": [
+    "The browser harness deliberately blocks external network requests, so third-party destination availability is supported by same-day source retrieval rather than click-through inside the harness.",
+    "The raw.githack candidate proxy did not return the lazy MotoGP image during manual preview; repository Chromium decoded it and the live deployment is checked separately.",
+    "No physical screen-reader audit was performed; automated accessibility-tree, focus, keyboard and semantic checks passed.",
+    "The experimental model has race-level rolling diagnostics but no completed-championship calibration set."
+  ]
+}
