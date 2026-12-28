@@ -1,5 +1,31 @@
 # Photo credits
 
+## Added in v29 — 28 December 2026
+
+### Formula 1: Singapore Grand Prix, 2010
+
+- File: `webber-singapore-2010-20261228.jpg` (960 × 640, 97,883 bytes).
+- Creator: **LG전자 / LGEPR**.
+- Source: [Mark Webber — Red Bull RB6 — 2010 Singapore Grand Prix, race.jpg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mark_Webber_-_Red_Bull_RB6_-_2010_Singapore_Grand_Prix,_race.jpg).
+- Exact licence: **Creative Commons Attribution 2.0 Generic (CC BY 2.0)**.
+- Licence: https://creativecommons.org/licenses/by/2.0/
+- The individual Commons file page identifies Mark Webber driving the Red Bull RB6 in the 2010 Singapore Grand Prix race, names LG전자 as author and records FlickreviewR 2's confirmation of the Flickr LGEPR licence on 5 October 2020. Checked 28 December 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `d4c83f9b8e692e8b76a5ba061fa6d830f9b37efac1e63a9f89284c5c2213d0fe`.
+
+### MotoGP: Teruel Grand Prix, MotorLand Aragón, 2020
+
+- File: `marquez-teruel-2020-20261228.jpg` (960 × 640, 166,897 bytes).
+- Creator: **Box Repsol**.
+- Source: [Álex Márquez 2020 Teruel.jpg — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%C3%81lex_M%C3%A1rquez_2020_Teruel.jpg).
+- Exact licence: **Creative Commons Attribution 2.0 Generic (CC BY 2.0)**.
+- Licence: https://creativecommons.org/licenses/by/2.0/
+- The individual Commons file page identifies Álex Márquez, Box Repsol, the 2020 Teruel Grand Prix context and licence, and records FlickreviewR 2's confirmation on 6 December 2020. Checked 28 December 2026.
+- Modifications: Wikimedia 960px thumbnail, proportionally resized; no cropping, recolouring or other edits.
+- SHA-256: `2631e461bc35b60c9891e2ff1ea091d70c9675e4cd6012fd18fb1741dcfa72d8`.
+
+Every prior image and credit remains in place because archived dashboard pages still reference those files. No creator, subject, team or organiser endorsement is implied.
+
 ## Added in v28 — 21 December 2026
 
 ### Formula 1: British Grand Prix, Silverstone, 2007

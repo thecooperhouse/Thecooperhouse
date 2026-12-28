@@ -1,5 +1,33 @@
 # Reproducible championship estimates
 
+## 28 December 2026 calculation
+
+Version `weekend-bootstrap-1.0.12` records a fresh check of the FIA final championship-points document, the post-season decision list, MotoGP's final standings and both completed calendars. The FIA web classifications table still omitted Abu Dhabi when checked, so it was not used in place of the final FIA championship-points document. The official final totals and the empirical method are unchanged.
+
+Both 2026 championship seasons are complete, so there are zero remaining Grands Prix, Sprints and maximum available points. The program nevertheless executed 200,000 trials per championship with seeds F1 `20261228` and MotoGP `20261229`; the already-clinched champions won every recorded path. Formula 1 constructors used the same 200,000 driver-outcome paths. Mathematical eligibility and maximum points remain recorded separately from the simulations.
+
+Run:
+
+```bash
+python championship_model.py --inputs inputs-2026-12-28.json --output reproduced.json --simulations 200000 --seed 20261228 --moto-seed 20261229 --half-life 5 --concentration 15 --batch-size 10000
+```
+
+The saved output records UTC calculation time, runtime, Python and NumPy versions, code/input hashes, seeds, trial counts, parameters, rolling held-out GP diagnostics and every invariant. A second identical run matched every substantive field after timestamp and runtime were excluded. The five held-out races remain diagnostics, not proof of championship calibration.
+
+## 21 December 2026 calculation
+
+Version `weekend-bootstrap-1.0.11` records a fresh official-source check of both completed championships, final classifications and calendars. The empirical method is unchanged.
+
+Both 2026 championship seasons are complete, so there are zero remaining Grands Prix, Sprints and maximum available points. The program nevertheless executed 200,000 trials per championship with seeds F1 `20261221` and MotoGP `20261222`; the already-clinched champions won every recorded path. Formula 1 constructors used the same 200,000 driver-outcome paths. Mathematical eligibility and maximum points remain recorded separately from the simulations.
+
+Run:
+
+```bash
+python championship_model.py --inputs inputs-2026-12-21.json --output reproduced.json --simulations 200000 --seed 20261221 --moto-seed 20261222 --half-life 5 --concentration 15 --batch-size 10000
+```
+
+The saved output records UTC calculation time, runtime, environment versions, hashes, seeds, trial counts, parameters, rolling held-out GP diagnostics and every invariant. A second identical run matched every substantive field after timestamp and runtime were excluded.
+
 ## 14 December 2026 calculation
 
 Version `weekend-bootstrap-1.0.10` records the FIA stewards’ final, non-appealable decision on McLaren’s Abu Dhabi Right of Review petition and a fresh check of MotoGP’s official final standings. The decision leaves the published Formula 1 classification and both championship tables unchanged. The empirical method is unchanged.
